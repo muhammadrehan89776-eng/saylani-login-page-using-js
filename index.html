@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SMIT Portal UI</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <h1 id="h1">Dashboard</h1>
+
+
+    <div class="container">
+
+        <div id="logo" class="logo">SMIT</div>
+        <h3 id="h3">Student Portal</h3>
+
+        <div class="tabs">
+            <button id="login-tab" class="active" onclick="showLogin()">Login</button>
+            <button id="create-tab" onclick="showCreate()">Create Password</button>
+        </div>
+
+
+        <div class="card login-form" id="login-form">
+            <h3>Login</h3>
+            <p>Kindly provide the CNIC number and password.</p>
+
+            <label>CNIC *</label>
+            <input type="text" id="login-cnic">
+
+            <label>Password *</label>
+            <input type="password" id="login-pass">
+
+            <button class="btn" onclick="login()">LOGIN</button>
+        </div>
+
+        <div class="card create-password" id="create-password">
+            <h3>Create Password</h3>
+            <p>Set your new password.</p>
+
+            <label>CNIC *</label>
+            <input type="text" id="create-cnic">
+
+            <label>DOB *</label>
+            <input type="date" id="dob">
+
+            <label>Confirm Password *</label>
+            <input type="password" id="create-pass">
+
+            <button type="button" class="btn" onclick="createPassword()">CREATE</button>
+        </div>
+
+        <button id="btn" class="teacher-btn">Login as teacher</button>
+
+    </div>
+
+
+
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
+
+
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
